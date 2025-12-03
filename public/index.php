@@ -1,12 +1,10 @@
 <?php
+session_start();
 
-function show($stuff){
-    echo "<pre>";
-        print_r($stuff);
-    echo "</pre>";
-} 
+require "../app/core/init.php";
 
-$URL = $_GET["url"] ?? "home";
-$URL = explode("/", $URL);
+$app = new App();
+$app->loadController();
 
-show($URL);
+
+
